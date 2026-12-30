@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:0e75b6&height=200&section=header&text=Avief%20Akbarsyah&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Mobile%20%26%20Web%20Developer%20%E2%80%A2%20Jakarta%2C%20Indonesia&descSize=18&descAlignY=58" alt="Avief Akbarsyah, Mobile and Web Developer in Jakarta, Indonesia" width="100%" />
+  <img src="./banner.svg" alt="Avief Akbarsyah, Mobile and Web Developer in Jakarta, Indonesia" width="100%" />
 </p>
 
 <p align="center">
@@ -104,7 +104,3 @@ I'm a mobile and web developer with about **3 years of experience** shipping pro
 </p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=aviefakbarsyahputra&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:203a43,100:0f2027&height=100&section=footer" alt="" width="100%" />
-</p>
