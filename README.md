@@ -18,7 +18,6 @@
 I'm a mobile and web developer with about **3 years of experience** shipping production apps. I care about the details people actually feel: a smooth checkout, a clear interface, and an app that stays stable after release.
 
 - 💼 Mobile Developer at **PT JCO Donuts & Coffee** (2023 – present)
-- 🌱 Currently learning **Kotlin**
 - ⚡ Fun fact: **I love Manchester United #GGMU**
 
 ---
